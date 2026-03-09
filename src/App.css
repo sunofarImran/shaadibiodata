@@ -1,0 +1,36 @@
+.container {
+  padding: 20px;
+  font-family: Arial, sans-serif;
+}
+
+.main {
+  display: flex;
+  gap: 20px;
+}
+
+.form,
+.preview {
+  flex: 1;
+  padding: 15px;
+  border: 1px solid #ddd;
+}
+
+input {
+  display: block;
+  margin: 8px 0;
+  padding: 8px;
+  width: 100%;
+}
+
+.template2 .card {
+  border: 1px solid #333;
+  padding: 15px;
+  text-align: center;
+}
+
+/* ✅ Responsive */
+@media (max-width: 768px) {
+  .main {
+    flex-direction: column;
+  }
+}
